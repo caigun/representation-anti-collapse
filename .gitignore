@@ -1,0 +1,16 @@
+/hpc.env
+/.upstream/
+/data/
+/runs/
+/logs/
+/environment/
+/.environment/
+.env
+*.local.env
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.log
+.DS_Store
