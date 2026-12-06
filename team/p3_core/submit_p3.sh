@@ -17,6 +17,9 @@ stage=${1:-}
 shift || true
 case "$stage" in
     smoke)
+        # Whitening activates at 256 rows (32 micro-batches of 8).
+        # Exercise the active term and a second optimizer update.
+        export TEAM_ARGS="${TEAM_ARGS:-} --max-batches 64"
         submit_train vicreg var 10 512 1 42 smoke
         submit_train vicreg whiten 10 512 1 42 smoke
         ;;
