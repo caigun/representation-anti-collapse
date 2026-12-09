@@ -1,0 +1,5 @@
+base	clip	beta	queue	whiten_eps	min_rows	epochs	seed
+vicreg	whiten	1	512	0.001	256	10	42
+vicreg	whiten	100	512	0.001	256	10	42
+vicreg	whiten	1	512	0.001	256	30	42
+vicreg	whiten	100	512	0.001	256	30	42

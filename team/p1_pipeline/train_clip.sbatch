@@ -21,7 +21,11 @@
 set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:?Submit this job from the project checkout.}"
 TEAM_GPU=1
-source team/p1_pipeline/hpc_common.sh
+if [[ -n "${HPC_GPU_PRIORITY_PARTITION:-}" && "${SLURM_JOB_PARTITION:-}" != "$HPC_GPU_PRIORITY_PARTITION" ]]; then
+    printf 'Expected partition %s; received %s.\n' "$HPC_GPU_PRIORITY_PARTITION" "${SLURM_JOB_PARTITION:-unknown}" >&2
+    exit 2
+fi
+source "${HPC_TEAM_RUNTIME:-team/p1_pipeline/hpc_common.sh}"
 
 BASE=${BASE:-vicreg} CLIP=${CLIP:-none} BETA=${BETA:-10} QUEUE=${QUEUE:-512}
 EPOCHS=${EPOCHS:-30} SEED=${SEED:-42} MODE=${MODE:-full}
