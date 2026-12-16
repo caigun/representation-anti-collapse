@@ -1,0 +1,1 @@
+receipt rm-rf.npz  file 99bb621a880f  score.py da90da7af110  F 4  d 128  linear 0.1527  kNN 0.1845

@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p4_winner/whiten-b10-q0-e10-s42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 37.73457313670598,
+    "val": 37.28443719389545
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.050873301993109465,
+      "between_share_median": 0.030067757354317434,
+      "channels_between_share_below_1pct": 6,
+      "total_variance_mean": 0.7907049422346871,
+      "within_variance_mean": 0.7449776520435893,
+      "between_variance_mean": 0.04572729019109788,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.04632126377627424,
+      "between_share_median": 0.02845147993428017,
+      "channels_between_share_below_1pct": 7,
+      "total_variance_mean": 0.7839422107327139,
+      "within_variance_mean": 0.7427322766327364,
+      "between_variance_mean": 0.04120993409997761,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.37261786323760626,
+  "channel_std": {
+    "val": {
+      "mean": 0.17663342809637778,
+      "min": 0.07225333370955232,
+      "fraction_below_1e-3": 0.0
+    }
+  },
+  "seconds": 581.3
+}

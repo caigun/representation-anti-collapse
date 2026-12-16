@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p1_e10/baseline-diag-e10/sigreg/seed-42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 50.10633740027623,
+    "val": 49.30274244019083
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.003625360165126226,
+      "between_share_median": 0.0017910852128680864,
+      "channels_between_share_below_1pct": 117,
+      "total_variance_mean": 1.1010803955524458e-07,
+      "within_variance_mean": 1.0988759612697712e-07,
+      "between_variance_mean": 2.2044342826745598e-10,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.0035252513132415213,
+      "between_share_median": 0.0018027782162003238,
+      "channels_between_share_below_1pct": 116,
+      "total_variance_mean": 1.0834219818681328e-07,
+      "within_variance_mean": 1.0813281551596072e-07,
+      "between_variance_mean": 2.093826708525594e-10,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.15908599007765312,
+  "channel_std": {
+    "val": {
+      "mean": 1.2794240252701805e-05,
+      "min": 3.5115835443049297e-06,
+      "fraction_below_1e-3": 1.0
+    }
+  },
+  "seconds": 534.2
+}

@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p4_from_nancy/logdet-b10-q512-e10-s42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 45.03058181298983,
+    "val": 45.61999181687709
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.035506310692703935,
+      "between_share_median": 0.026747029692079087,
+      "channels_between_share_below_1pct": 23,
+      "total_variance_mean": 0.8726647499792922,
+      "within_variance_mean": 0.8411041265821064,
+      "between_variance_mean": 0.0315606233971857,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.03022575998888162,
+      "between_share_median": 0.024825364648262786,
+      "channels_between_share_below_1pct": 26,
+      "total_variance_mean": 0.8691717005304331,
+      "within_variance_mean": 0.8426064416358582,
+      "between_variance_mean": 0.026565258894574888,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.31859389119029125,
+  "channel_std": {
+    "val": {
+      "mean": 0.15148988738556152,
+      "min": 0.058321524975864264,
+      "fraction_below_1e-3": 0.0
+    }
+  },
+  "seconds": 464.2
+}

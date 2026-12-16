@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/team/whiten-b10-q512-e10-s44",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 35.41122117241324,
+    "val": 34.87716010362779
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.026941478605737104,
+      "between_share_median": 0.01953321339526222,
+      "channels_between_share_below_1pct": 30,
+      "total_variance_mean": 0.8844735334157761,
+      "within_variance_mean": 0.8603537496296145,
+      "between_variance_mean": 0.024119783786161468,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.023864377830793336,
+      "between_share_median": 0.017686088641970875,
+      "channels_between_share_below_1pct": 34,
+      "total_variance_mean": 0.8830232135863385,
+      "within_variance_mean": 0.8617612961111549,
+      "between_variance_mean": 0.021261917475183516,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.341970561244751,
+  "channel_std": {
+    "val": {
+      "mean": 0.13415082921017055,
+      "min": 0.03854306190211985,
+      "fraction_below_1e-3": 0.0
+    }
+  },
+  "seconds": 478.7
+}

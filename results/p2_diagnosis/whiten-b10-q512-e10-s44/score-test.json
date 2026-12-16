@@ -1,0 +1,20 @@
+{
+  "file": "/scratch/sy4732/representation-anti-collapse/runs/team/whiten-b10-q512-e10-s44/embeddings.npz",
+  "split": "test",
+  "num_frames": 4,
+  "dimension": 128,
+  "linear": {
+    "alpha": 0.0782033744861298,
+    "zeta": 0.3791966166884513,
+    "mse": 0.22869999558729054,
+    "ridge_penalty": 1.0
+  },
+  "knn": {
+    "alpha": 0.08799865106056572,
+    "zeta": 0.4962644350170834,
+    "mse": 0.29213154303882455,
+    "k": 10
+  },
+  "mean_of_linear_and_knn": 0.26041576931305754,
+  "score_py_fingerprint": "da90da7af110"
+}
