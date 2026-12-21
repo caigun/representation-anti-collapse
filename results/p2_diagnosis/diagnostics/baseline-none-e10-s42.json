@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p1_e10/baseline-diag-e10/none/seed-42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 51.55673212538685,
+    "val": 50.72881656445828
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.0005979221032514202,
+      "between_share_median": 0.00023487758230534623,
+      "channels_between_share_below_1pct": 127,
+      "total_variance_mean": 4.628257492217317e-07,
+      "within_variance_mean": 4.626985580784235e-07,
+      "between_variance_mean": 1.2719114330815112e-10,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.0005807512379879529,
+      "between_share_median": 0.00022078586875074656,
+      "channels_between_share_below_1pct": 127,
+      "total_variance_mean": 4.617850123613453e-07,
+      "within_variance_mean": 4.6166266142190344e-07,
+      "between_variance_mean": 1.2235093944177685e-10,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.1691679580485378,
+  "channel_std": {
+    "val": {
+      "mean": 9.729751972544635e-06,
+      "min": 3.128216020913597e-06,
+      "fraction_below_1e-3": 1.0
+    }
+  },
+  "seconds": 541.3
+}

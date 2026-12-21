@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p1_e10/baseline-diag-e10/vicreg/seed-42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 44.01518716870279,
+    "val": 44.00162387415426
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.02157121639225073,
+      "between_share_median": 0.01640205798316771,
+      "channels_between_share_below_1pct": 38,
+      "total_variance_mean": 0.9037730771087491,
+      "within_variance_mean": 0.884038669275605,
+      "between_variance_mean": 0.019734407833144025,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.018933946595231864,
+      "between_share_median": 0.014613903442216254,
+      "channels_between_share_below_1pct": 42,
+      "total_variance_mean": 0.9011854872838752,
+      "within_variance_mean": 0.8839505147210205,
+      "between_variance_mean": 0.017234972562854597,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.3657995136492945,
+  "channel_std": {
+    "val": {
+      "mean": 0.12174752641186665,
+      "min": 0.03915931518349302,
+      "fraction_below_1e-3": 0.0
+    }
+  },
+  "seconds": 447.7
+}

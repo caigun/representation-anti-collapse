@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p4_winner/predonly+whiten-b10-q512-e10-s42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 52.51276589576636,
+    "val": 51.48990678784913
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.00019829032413353382,
+      "between_share_median": 8.437188453416691e-05,
+      "channels_between_share_below_1pct": 128,
+      "total_variance_mean": 1.0975930726309866e-05,
+      "within_variance_mean": 1.0975386780654163e-05,
+      "between_variance_mean": 5.439456557004668e-10,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.00020278076667919727,
+      "between_share_median": 8.305497358177596e-05,
+      "channels_between_share_below_1pct": 128,
+      "total_variance_mean": 1.0968341107204764e-05,
+      "within_variance_mean": 1.0967789008118465e-05,
+      "between_variance_mean": 5.520990862993963e-10,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.12320886335088088,
+  "channel_std": {
+    "val": {
+      "mean": 2.1719878210315904e-05,
+      "min": 9.045097617994264e-06,
+      "fraction_below_1e-3": 1.0
+    }
+  },
+  "seconds": 489.2
+}

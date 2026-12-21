@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/q0_seeds/whiten-b10-q0-e10-s44",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 37.81205576439742,
+    "val": 37.31079253797873
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.04949518026757418,
+      "between_share_median": 0.03299490403426945,
+      "channels_between_share_below_1pct": 3,
+      "total_variance_mean": 0.7809136326451745,
+      "within_variance_mean": 0.7362686330119517,
+      "between_variance_mean": 0.04464499963322291,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.04526629867981402,
+      "between_share_median": 0.029440067808362926,
+      "channels_between_share_below_1pct": 4,
+      "total_variance_mean": 0.7755075417309351,
+      "within_variance_mean": 0.7351956547068308,
+      "between_variance_mean": 0.0403118870241042,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.3496039263497951,
+  "channel_std": {
+    "val": {
+      "mean": 0.17526235466885773,
+      "min": 0.0763794754932109,
+      "fraction_below_1e-3": 0.0
+    }
+  },
+  "seconds": 593.7
+}

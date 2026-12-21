@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p3_q2048/whiten-b10-q2048-e10-s42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 38.851368137177055,
+    "val": 39.148190910823224
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.030383055892785754,
+      "between_share_median": 0.020197737774493567,
+      "channels_between_share_below_1pct": 29,
+      "total_variance_mean": 0.87212876956457,
+      "within_variance_mean": 0.8451394467242257,
+      "between_variance_mean": 0.026989322840344346,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.02627551340222485,
+      "between_share_median": 0.017353107930472886,
+      "channels_between_share_below_1pct": 34,
+      "total_variance_mean": 0.8678753269098152,
+      "within_variance_mean": 0.844771419801668,
+      "between_variance_mean": 0.023103907108146922,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.35286994569641894,
+  "channel_std": {
+    "val": {
+      "mean": 0.13839011706237198,
+      "min": 0.045795809502279065,
+      "fraction_below_1e-3": 0.0
+    }
+  },
+  "seconds": 580.6
+}

@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p3_from_yy/var-b10-q512-e10-s42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 40.57277013289811,
+    "val": 41.003611562053585
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.03079700484921171,
+      "between_share_median": 0.02313311997470069,
+      "channels_between_share_below_1pct": 19,
+      "total_variance_mean": 0.8841523238897148,
+      "within_variance_mean": 0.8565393006321003,
+      "between_variance_mean": 0.027613023257614257,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.02637729007993934,
+      "between_share_median": 0.020208651889701012,
+      "channels_between_share_below_1pct": 26,
+      "total_variance_mean": 0.8808502643593566,
+      "within_variance_mean": 0.8573745444618825,
+      "between_variance_mean": 0.023475719897474212,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.32683158373922283,
+  "channel_std": {
+    "val": {
+      "mean": 0.1432728596697608,
+      "min": 0.0483468898058589,
+      "fraction_below_1e-3": 0.0
+    }
+  },
+  "seconds": 476.7
+}

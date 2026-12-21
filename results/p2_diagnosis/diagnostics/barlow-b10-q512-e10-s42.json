@@ -1,0 +1,40 @@
+{
+  "run": "/scratch/sy4732/representation-anti-collapse/runs/p4_from_nancy/barlow-b10-q512-e10-s42",
+  "windows": {
+    "train": 3000,
+    "val": 1776
+  },
+  "rankme": {
+    "train": 21.5771714584395,
+    "val": 21.53553795799285
+  },
+  "spread_split": {
+    "train": {
+      "between_share_mean": 0.09401245304693373,
+      "between_share_median": 0.08076799283037042,
+      "channels_between_share_below_1pct": 0,
+      "total_variance_mean": 0.832151544695017,
+      "within_variance_mean": 0.7559530236741144,
+      "between_variance_mean": 0.07619852102090244,
+      "channels": 128
+    },
+    "val": {
+      "between_share_mean": 0.08603008375554244,
+      "between_share_median": 0.07580103838353844,
+      "channels_between_share_below_1pct": 0,
+      "total_variance_mean": 0.8155693920106055,
+      "within_variance_mean": 0.7475275924579168,
+      "between_variance_mean": 0.06804179955268877,
+      "channels": 128
+    }
+  },
+  "time_probe_r2": 0.22458956576506972,
+  "channel_std": {
+    "val": {
+      "mean": 0.2542148442486689,
+      "min": 0.12191861276506795,
+      "fraction_below_1e-3": 0.0
+    }
+  },
+  "seconds": 175.7
+}
