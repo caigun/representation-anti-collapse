@@ -1,0 +1,20 @@
+{
+  "file": "embeddings.npz",
+  "split": "val",
+  "num_frames": 4,
+  "dimension": 128,
+  "linear": {
+    "alpha": 0.03188240228991446,
+    "zeta": 0.301591700637929,
+    "mse": 0.16673705146392173,
+    "ridge_penalty": 0.001
+  },
+  "knn": {
+    "alpha": 0.028236220046165272,
+    "zeta": 0.29237564684971473,
+    "mse": 0.16030593344794,
+    "k": 5
+  },
+  "mean_of_linear_and_knn": 0.16352149245593087,
+  "score_py_fingerprint": "da90da7af110"
+}

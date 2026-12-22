@@ -1,0 +1,41 @@
+dataset:
+  name: active_matter
+  num_frames: 4
+  num_chans: 11
+  resolution: 224
+  offset: 1
+model:
+  objective: jepa
+  dims:
+  - 16
+  - 32
+  - 64
+  - 128
+  - 128
+  num_res_blocks:
+  - 3
+  - 3
+  - 3
+  - 9
+  - 3
+train:
+  num_epochs: 30
+  batch_size: 8
+  target_global_batch_size: 256
+  report_every: 100
+  include_labels: false
+  sim_coeff: 2
+  std_coeff: 40
+  cov_coeff: 2
+  bcs_coeff: 1
+  num_slices: 1024
+  lr_scheduler_warmup_epochs: 2
+  min_lr: 1.0e-06
+  lr: 0.001
+  weight_decay: 0.05
+  noise_std: 1.0
+  distributed: false
+ft:
+  task: regression
+  head_type: linear
+  num_epochs: 100

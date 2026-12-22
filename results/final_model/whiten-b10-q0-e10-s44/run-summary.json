@@ -1,0 +1,34 @@
+{
+  "base": "vicreg",
+  "clip": "whiten",
+  "beta": "10",
+  "queue": "0",
+  "epochs": "10",
+  "seed": "44",
+  "run": "whiten-b10-q0-e10-s44",
+  "job_id": "26231896",
+  "source_revision": "634a4ef4a101c3db439588e59be76f13035ae557",
+  "gpu": "NVIDIA B200",
+  "partition": "b200_gdurett",
+  "training_seconds": 5538.834564134944,
+  "official_validation": {
+    "file": "embeddings.npz",
+    "split": "val",
+    "num_frames": 4,
+    "dimension": 128,
+    "linear": {
+      "alpha": 0.04030590712295786,
+      "zeta": 0.3160594782145256,
+      "mse": 0.17818269266874173,
+      "ridge_penalty": 10.0
+    },
+    "knn": {
+      "alpha": 0.023939519769329003,
+      "zeta": 0.23825443424888115,
+      "mse": 0.13109697700910508,
+      "k": 10
+    },
+    "mean_of_linear_and_knn": 0.1546398348389234,
+    "score_py_fingerprint": "da90da7af110"
+  }
+}

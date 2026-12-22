@@ -1,0 +1,88 @@
+{
+  "source_revision": "447b704bba0c656a1e4cc6540eaa002631932326",
+  "score_py_fingerprint": "da90da7af110",
+  "split": "val",
+  "runs": {
+    "vicreg": {
+      "job_id": 25974451,
+      "epochs_completed": 10,
+      "seed": 42,
+      "gpu": "NVIDIA L40S",
+      "training_seconds": 6574.229724289384,
+      "encoder_sha256": "9517c860bda1c4d8c6b9be2e7b5e861a5185ebfaa6a0d75ebc731da494d80323",
+      "official_validation": {
+        "split": "val",
+        "num_frames": 4,
+        "dimension": 128,
+        "linear": {
+          "alpha": 0.07950731221324073,
+          "zeta": 0.4065414253862187,
+          "mse": 0.24302436879972972,
+          "ridge_penalty": 0.001
+        },
+        "knn": {
+          "alpha": 0.07731796273112942,
+          "zeta": 0.4511755790592721,
+          "mse": 0.26424677089520077,
+          "k": 20
+        },
+        "mean_of_linear_and_knn": 0.25363556984746527,
+        "score_py_fingerprint": "da90da7af110"
+      }
+    },
+    "sigreg": {
+      "job_id": 26007001,
+      "epochs_completed": 10,
+      "seed": 42,
+      "gpu": "NVIDIA B200",
+      "training_seconds": 5322.520387094002,
+      "encoder_sha256": "3787311116f97ea25e4ee10bf3fe4ecaefdac129b15fb13994e995925fb957a3",
+      "official_validation": {
+        "split": "val",
+        "num_frames": 4,
+        "dimension": 128,
+        "linear": {
+          "alpha": 0.10971756872696406,
+          "zeta": 0.5953499811182498,
+          "mse": 0.3525337749226069,
+          "ridge_penalty": 10.0
+        },
+        "knn": {
+          "alpha": 0.09819012331336825,
+          "zeta": 0.4909702223934681,
+          "mse": 0.2945801728534182,
+          "k": 10
+        },
+        "mean_of_linear_and_knn": 0.3235569738880125,
+        "score_py_fingerprint": "da90da7af110"
+      }
+    },
+    "none": {
+      "job_id": 26007002,
+      "epochs_completed": 10,
+      "seed": 42,
+      "gpu": "NVIDIA B200",
+      "training_seconds": 5304.898238153197,
+      "encoder_sha256": "5216ecf0ea0be7568d666371152fd6a148ffb07e2458c7365380bcb9fb113d94",
+      "official_validation": {
+        "split": "val",
+        "num_frames": 4,
+        "dimension": 128,
+        "linear": {
+          "alpha": 0.07022238771645777,
+          "zeta": 0.5577208166929385,
+          "mse": 0.3139716022046981,
+          "ridge_penalty": 100.0
+        },
+        "knn": {
+          "alpha": 0.06087569214292587,
+          "zeta": 0.48791455117168414,
+          "mse": 0.274395121657305,
+          "k": 10
+        },
+        "mean_of_linear_and_knn": 0.2941833619310016,
+        "score_py_fingerprint": "da90da7af110"
+      }
+    }
+  }
+}
