@@ -4,7 +4,7 @@
 #
 #   team/p3_core/submit_p3.sh smoke                          Day 2: 1-epoch check of var and whiten
 #   team/p3_core/submit_p3.sh screen                         Day 2: control and V2, 10 epochs, seed 42
-#   team/p3_core/submit_p3.sh winner CLIP BETA QUEUE         Day 3: winner, full 30 epochs, seed 42
+#   team/p3_core/submit_p3.sh winner CLIP BETA QUEUE         Day 3: winner, 10 epochs, seed 42
 #   team/p3_core/submit_p3.sh queue CLIP BETA OTHER_QUEUE    Day 3: queue-size ablation, 10 epochs
 #
 # Screening settings: beta 10, queue 512 (the plan's defaults).
@@ -25,7 +25,7 @@ case "$stage" in
         submit_train vicreg whiten 10 512 10 42
         ;;
     winner)
-        submit_train vicreg "${1:?clip}" "${2:?beta}" "${3:?queue}" 30 42
+        submit_train vicreg "${1:?clip}" "${2:?beta}" "${3:?queue}" 10 42
         ;;
     queue)
         submit_train vicreg "${1:?clip}" "${2:?beta}" "${3:?other queue size, e.g. 2048}" 10 42
